@@ -1,6 +1,6 @@
 # AnimSpec character field guide
 
-[Open the guide](https://animspec.github.io/puppet/) · [Download the drawing and runnable exercise](https://animspec.github.io/puppet/pip-starter.zip) · [Read the plugin documentation](https://github.com/Animspec/puppet)
+[Open the guide](https://animspec.github.io/character-guide/) · [Download the drawing and runnable exercise](https://animspec.github.io/character-guide/pip-starter.zip) · [Read the plugin documentation](https://github.com/Animspec/puppet)
 
 Design a pose, place bones on your own PNG, and explore three performances rendered with AnimSpec and the puppet plugin. The sketchbook runs in the browser and keeps selected files on the device.
 
