@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Make a character move · AnimSpec</title>
+    <meta
+      name="description"
+      content="Draw an original character, place joints on a PNG, and animate a four-second performance with AnimSpec and puppet. A hands-on guide with a working starter kit."
+    />
+    <link rel="icon" href="kit/pip.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="guide.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to guide</a>
+    <header>
+      <nav class="wrap">
+        <a href="#top" class="logo"
+          ><svg viewBox="0 0 40 40" width="37" height="37" aria-hidden="true">
+            <rect width="40" height="40" rx="10" fill="#163639" />
+            <path d="M6 30 19 8h3l12 22h-7L20 17l-7 13Z" fill="#ff815c" />
+            <circle cx="20" cy="28" r="3" fill="#ffdf86" /></svg
+          >AnimSpec</a
+        ><a href="#draw">Drawing</a><a href="#rig">Rigging</a
+        ><a href="#move">Motion</a><a href="#share">Sharing</a
+        ><a class="repo" href="https://github.com/Animspec/puppet">GitHub</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="hero wrap" id="top">
+        <div>
+          <div class="eyebrow"><i></i> Character field guide</div>
+          <h1>Make a character <em>move.</em></h1>
+          <p class="intro">
+            Start with one drawing. Give it a gesture, a rhythm and a reason to
+            move. Build your first four-second loop with AnimSpec and the puppet
+            plugin.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#draw">Start the guide <span>↓</span></a
+            ><a class="btn light" href="pip-starter.zip" download
+              >Get the starter kit <span>↓</span></a
+            >
+          </div>
+          <small>For artists and developers · PNG + JSON · Node.js 22+</small>
+        </div>
+        <figure class="stage">
+          <div class="paper">
+            <div class="tag">Pip &nbsp; / &nbsp; 01</div>
+            <button id="play" aria-label="Play animation"></button>
+            <video
+              id="clip"
+              src="hello.mp4"
+              poster="poster.png"
+              width="600"
+              height="700"
+              muted
+              playsinline
+              loop
+              preload="auto"
+              aria-label="Pip, a teal courier robot with an orange headset, waving a yellow glove."
+            ></video>
+            <svg class="stars" viewBox="0 0 80 80" aria-hidden="true">
+              <path
+                fill="#f35e37"
+                d="M30 5Q34 34 54 36Q34 40 30 67Q27 40 5 36Q27 34 30 5"
+              />
+              <path
+                fill="#148b80"
+                d="M61 0Q62 16 76 18Q62 20 61 35Q59 20 47 18Q59 16 61 0"
+              />
+            </svg>
+          </div>
+          <div class="moods" aria-label="Choose a performance">
+            <button aria-pressed="true">Friendly</button
+            ><button aria-pressed="false">Curious</button
+            ><button aria-pressed="false">Excited</button>
+          </div>
+          <figcaption id="caption" aria-live="polite">
+            A slow head tilt accompanies a quick wave.
+          </figcaption>
+        </figure>
+      </div>
+      <div class="band">
+        <section class="wrap duo" id="draw">
+          <div>
+            <div class="eyebrow">01 &nbsp; / &nbsp; Draw</div>
+            <h2>Give the pose a purpose.</h2>
+            <p>
+              What just happened, and what does your character do about it? Pip
+              spotted a friend across a station. The raised glove tells that
+              story even in a still frame.
+            </p>
+            <p>
+              Try the same idea with a shy mushroom, a parade float or a lantern
+              with a tail. A character can say hello with a leaf, a flicker of
+              movement or a bow.
+            </p>
+          </div>
+          <div class="prompt">
+            <div class="eyebrow">Your sketch prompt</div>
+            <blockquote id="idea" aria-live="polite">
+              A night gardener hears the first raindrop. One leaf lifts, waits,
+              then settles.
+            </blockquote>
+            <button class="btn" id="shuffle">Another prompt</button>
+          </div>
+        </section>
+        <section class="wrap duo spacing">
+          <figure>
+            <div class="pair">
+              <img
+                src="spacing.png"
+                width="440"
+                height="180"
+                alt="Two crops of Pip at the inward swing. The first thumb crowds the ear. In the second a clear gap separates them."
+              />
+            </div>
+            <figcaption>
+              <span>Before · crowded</span><span>After · clear</span>
+            </figcaption>
+          </figure>
+          <div>
+            <h3>Draw the empty space, too.</h3>
+            <p>
+              The plugin bends one sheet of pixels. If a sleeve touches a coat,
+              both can move together. Pip’s first thumb brushed the headset.
+              Moving the head left gave the glove room to swing.
+            </p>
+            <ul>
+              <li>Sketch the two extremes before polishing the middle pose.</li>
+              <li>
+                Leave transparent padding around the silhouette. Check hair,
+                fingers and feet at both extremes.
+              </li>
+              <li>
+                Export a transparent PNG and keep the layered original. Save
+                shadows and scenery for a separate stage.
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <section id="rig" class="wrap chapter">
+        <div class="eyebrow">02 &nbsp; / &nbsp; Rig</div>
+        <h2>Find the hinges.</h2>
+        <p class="lead">
+          A bone starts at a pivot and points toward the part it controls. Place
+          a shoulder before an elbow, then make the forearm a child of the upper
+          arm. A child follows its parent.
+        </p>
+        <div class="workbench">
+          <div class="board">
+            <canvas
+              tabindex="0"
+              aria-label="Rest pose bone placement. Arrow keys move the crosshair. Enter places a point."
+              width="960"
+              height="1120"
+            ></canvas>
+          </div>
+          <div class="tools">
+            <div class="row">
+              <strong>Bone sketchbook</strong
+              ><label class="upload"
+                >Open PNG<input type="file" accept="image/png" id="png"
+              /></label>
+            </div>
+            <p>
+              Explore Pip’s rig or open your own art. Images stay in this tab.
+              Click a pivot, then an endpoint. Keyboard users can use the arrows
+              and Enter. Hold Shift for larger steps.
+            </p>
+            <div class="row">
+              <label
+                >Bone name<input
+                  id="name"
+                  value="tip"
+                  maxlength="16"
+                  autocomplete="off" /></label
+              ><label>Parent<select id="parent"></select></label
+              ><label
+                >Radius<input
+                  type="number"
+                  id="radius"
+                  min="0.001"
+                  max="2"
+                  step="0.005"
+                  value="0.06"
+              /></label>
+            </div>
+            <div class="row">
+              <button class="sub" id="undo">Undo</button
+              ><button class="sub" id="clear">Clear rig</button
+              ><button class="sub" id="restore">Restore Pip</button>
+            </div>
+            <div id="status" role="status">Loading artwork…</div>
+            <pre id="bones" tabindex="0"></pre>
+            <div class="actions">
+              <button class="btn" id="download">Save hello.json ↓</button
+              ><button class="btn light" id="copy">Copy bones</button>
+            </div>
+            <p id="hint">
+              The saved exercise gently rotates the final bone. For Pip’s
+              complete wave, use the starter kit.
+            </p>
+          </div>
+        </div>
+        <details open>
+          <summary>How to read a bone</summary>
+          <pre>fore 0.75 0.56 0.82 0.42 0.05 arm</pre>
+          <p>
+            Read left to right. <strong>fore</strong> is the name. The elbow
+            starts at 75% of the image width and 56% of its height. The wrist
+            ends at 82% and 42%. The radius is 5% of image height. The parent is
+            <strong>arm</strong>. Use a dash for an independent root.
+          </p>
+          <p>
+            Separate entries with semicolons. Use 1–16 lowercase letters, digits
+            or hyphens for each unique name. The plugin accepts up to eight
+            slots. Invalid entries and their children can disappear silently.
+            Keep parents first.
+          </p>
+        </details>
+        <details>
+          <summary>How far should a joint reach?</summary>
+          <p>
+            Radius controls how quickly influence fades with distance. For a
+            thin forearm, try 0.05. For a broad torso, try 0.13. Watch the
+            outline as you change one number. A crease suggests a narrow
+            influence. A moving neighbor suggests a broad one. An independent
+            base bone can help keep the feet still.
+          </p>
+        </details>
+      </section>
+      <div class="band">
+        <section id="move" class="wrap chapter">
+          <div class="eyebrow">03 &nbsp; / &nbsp; Animate</div>
+          <h2>One pose, three performances.</h2>
+          <p class="lead">
+            Use the working example first. Then change just the timing. A slow
+            turn can feel thoughtful. The same tilt, repeated twice as fast, can
+            look impatient.
+          </p>
+          <div class="duo">
+            <div>
+              <h3>Render Pip locally</h3>
+              <p>
+                Download and extract the
+                <a href="pip-starter.zip" download>starter kit</a>. Open a
+                terminal inside the folder containing <code>package.json</code>.
+                Use Node.js 22 or newer and npm.
+              </p>
+              <pre>
+npm install
+npm start
+npm start -- curious
+npm start -- excited</pre>
+              <p>
+                Each command after installation writes 120 PNGs at 30 fps under
+                <code>frames/</code>. To make a movie, install FFmpeg with
+                libx264 and run this from the same folder.
+              </p>
+              <pre>
+ffmpeg -framerate 30 -i frames/hello/%03d.png -c:v libx264 -pix_fmt yuv420p hello.mp4</pre>
+            </div>
+            <div>
+              <h3>Direct the wrist</h3>
+              <p>
+                In <code>hello.json</code>, find <code>layers[0].bind.r4</code>.
+                Pip’s hand is the fifth bone. Rotation slots start at zero. Try
+                these values in place of its current binding.
+              </p>
+              <pre>
+{
+  "from": "osc",
+  "wave": "sine",
+  "period": 2,
+  "out": [-6, 6]
+}</pre>
+              <p>
+                Run <code>npm start</code> again. Pip now waves twice in four
+                seconds with a smaller arc. Positive rotation goes clockwise.
+                Try a period of 1 for a brisk wave. Stretch uses
+                <code>s0</code> through <code>s7</code>. Keep stretches small.
+              </p>
+            </div>
+          </div>
+          <details open>
+            <summary>Use your own drawing</summary>
+            <ol>
+              <li>
+                Make a copy of the starter folder. In the sketchbook, open your
+                PNG, draw one or more bones and save the generated
+                <code>hello.json</code>.
+              </li>
+              <li>
+                In that copy, replace <code>pip.png</code> with your PNG,
+                keeping that filename, and replace <code>hello.json</code> with
+                the downloaded file. The asset ID is just a local key.
+              </li>
+              <li>
+                Run <code>npm install</code> once, then <code>npm start</code>.
+                The last bone rocks by four degrees. If that bone is an anchor,
+                move its binding to the slot you want to animate. Pip’s other
+                two specs still belong to Pip.
+              </li>
+              <li>
+                After deliberately repainting the same artwork, run
+                <code>npm start -- hello --update-art</code> to refresh its
+                dimensions and SHA-256. Recheck pivots if you changed the crop.
+              </li>
+            </ol>
+          </details>
+          <details>
+            <summary>Borrow a timing trick from Juno</summary>
+            <p>
+              In the Juno satellite mechanic study, the forearm leads the wrist
+              by 65 milliseconds, about two frames at 30 fps. That tiny delay
+              makes the wave feel less rigid. Give two rotation slots separate
+              signal bands and sample the same wave at different times.
+            </p>
+            <pre>
+const wave = t =&gt; 0.5 + 0.5 * Math.sin(2 * Math.PI * t)
+const values = Float64Array.of(wave(t), wave(t - 0.065))</pre>
+            <p>
+              Inside the starter’s <code>render(index)</code>, define
+              <code>const t = index / 30</code> before these lines. Use the new
+              values for the frame’s values and spectrum. In Pip’s JSON, set
+              <code>r3</code> to <code>{"from":"band:0","out":[-6,6]}</code> and
+              <code>r4</code> to <code>{"from":"band:1","out":[-10,10]}</code>.
+              Keep the head oscillator. Try a delay of zero and compare the two
+              loops.
+            </p>
+          </details>
+          <details>
+            <summary>What if the drawing tears or loses color?</summary>
+            <p>
+              Reduce the angle, check the pivot, then adjust radius. A denser
+              grid helps small details. This release supports up to 24 columns
+              and 33 rows. Keep creative mode enabled for the original colors.
+              Transparent ink mode can remove dark paint. For color artwork,
+              preview over white and black and check the alpha edges before
+              compositing.
+            </p>
+            <p>
+              A single painted mesh cannot reveal a hidden palm, change the
+              mouth shape or turn a head in 3D. Draw a second pose or expression
+              and swap images in the host when the performance needs it.
+            </p>
+          </details>
+        </section>
+      </div>
+      <section id="share" class="wrap chapter">
+        <div class="eyebrow">04 &nbsp; / &nbsp; Share</div>
+        <h2>Make it easy to remix.</h2>
+        <div class="duo">
+          <div>
+            <p>
+              Tell the next artist what you meant. Which pose do you love? Which
+              angles break the drawing? A small note about the limits saves
+              hours of guesswork.
+            </p>
+            <p>
+              Use this suggested handoff for a community submission. It’s an
+              example format. The engine only needs the spec, its declared
+              assets and the frame inputs.
+            </p>
+            <a class="btn light" href="kit/CHARACTER.md" download
+              >Download the character template ↓</a
+            >
+          </div>
+          <div class="checks">
+            <h3>Before you share</h3>
+            <label
+              ><input type="checkbox" />I checked the motion at full speed and
+              frame by frame.</label
+            >
+            <label
+              ><input type="checkbox" />I rendered frame 0 twice and compared it
+              with the pose at four seconds.</label
+            >
+            <label
+              ><input type="checkbox" />My ZIP includes the PNG, spec, signal or
+              generator, preview, setup steps and tested versions.</label
+            >
+            <label
+              ><input type="checkbox" />I tested a clean extraction without
+              local paths or secrets.</label
+            >
+            <label
+              ><input type="checkbox" />I credited the artists and confirmed
+              permission and license terms for every asset.</label
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <b>AnimSpec &nbsp; / &nbsp; Character field guide</b
+        ><a
+          href="https://github.com/Animspec/animspec/blob/main/docs/user-guide.md"
+          >Engine guide</a
+        ><a href="https://github.com/Animspec/puppet">Puppet 0.1.0</a
+        ><a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
