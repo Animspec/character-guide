@@ -6,6 +6,21 @@
 
 What makes the gesture theirs? A nervous lamp might hesitate between dips. A delighted one might overshoot, then settle. Try describing the same action with two different feelings. The five [gallery studies](https://animspec.github.io/character-guide/#gallery) are examples. Choose your own subject, style, timing and number of joints.
 
+## Optional help drafting a proposal
+
+[Copy a prompt with your checklist choices](https://animspec.github.io/character-guide/#ai-prompt), or paste this short version into an AI tool you’re allowed to use. Review the draft yourself before posting.
+
+```text
+Help me pitch one original character and one gesture for AnimSpec.
+Ask about my idea first if I haven’t described it.
+Draft a title and a short description in my voice. What happened?
+What moves first, what stays still, and what could another artist try?
+If I have files, check for a transparent PNG, AnimSpec JSON, frame inputs,
+setup notes, a tested preview and credits. Give one next step per gap.
+Flag any tests or permissions you cannot confirm. Respect preview-only work.
+Keep private information out of the draft. Do not publish anything.
+```
+
 ## Sharing work safely
 
 GitHub issues and pull requests are public. Share only material you can post. Name the creator, collaborators, tools and sources, and state the permissions or license for each asset and any separate code. Say whether others can display, modify or redistribute it. If you can only share a rendered preview, mark it **preview only** and leave out the source files. Juno is an example of this distinction. A submission does not guarantee inclusion.

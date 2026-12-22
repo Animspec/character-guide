@@ -12,6 +12,8 @@ This branch contains a static GitHub Pages site. For local testing, run `python3
 
 [Pitch a character](https://github.com/Animspec/character-guide/issues/new?template=character.md) with a single gesture. Artists and developers can use the [contribution guide](CONTRIBUTING.md) and [character template](kit/CHARACTER.md).
 
+[Copy an optional AI prompt](https://animspec.github.io/character-guide/#ai-prompt) to draft a proposal or check the project handoff. Only the checklist choices go into the prompt. No files are uploaded.
+
 ## AI reference and maintenance
 
 The [AI guide](https://animspec.github.io/character-guide/llms.txt) is also available at [llm.txt](https://animspec.github.io/character-guide/llm.txt). Keep both files identical with `cp llms.txt llm.txt`. After editing a motion study, regenerate its film and poster, then rebuild the download with `zip -q motion-studies.zip studies/*.{svg,png,json,mjs,md}` in Bash from a clean tree.

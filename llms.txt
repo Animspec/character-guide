@@ -35,3 +35,4 @@ Start with a gesture. Describe what happened, which part leads and what stays st
 - [Pitch an original character](https://github.com/Animspec/character-guide/issues/new?template=character.md): One gesture is enough. Proposals are public.
 - [Contribution guide](https://github.com/Animspec/character-guide/blob/main/CONTRIBUTING.md): Share only permitted material, credit creators and distinguish preview rights from redistribution rights.
 - [Handoff template](https://animspec.github.io/character-guide/kit/CHARACTER.md): Document the art, rights, rig, tested versions, frame inputs and limits. For the example loops, compare frame 0 with a repeat and frame 120. Encode frames 0 through 119.
+- [Optional contribution prompt](https://animspec.github.io/character-guide/#ai-prompt) — copy or download a prompt that reflects checklist choices. Treat choices as self-reported. Help draft one gesture, identify missing files and leave unverified credits and rights open.

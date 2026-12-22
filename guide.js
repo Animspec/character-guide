@@ -401,3 +401,54 @@ function revealTiming() {
 }
 window.addEventListener("hashchange", revealTiming);
 revealTiming();
+
+// Keep the review local. The only user input in the prompt is checkbox state.
+function setupContributionPrompt() {
+  const checks = Array.from(document.querySelectorAll("#share .checks input"));
+  const preview = $("#prompt-text");
+  const status = $("#prompt-status");
+  function refresh() {
+    const items = checks.map((check) => {
+      const label = check.closest("label").textContent.trim().replace(/\s+/g, " ");
+      return `- [${check.checked ? "x" : " "}] ${label}`;
+    });
+    preview.value = `Help me prepare an original character and one movement for the AnimSpec Character Field Guide. Keep my style and explain your suggestions in plain language.
+
+My idea
+[Ask me about my character and gesture if I have not described them yet.]
+
+My checklist
+${items.join("\n")}
+
+An [x] is my own report. A blank means unknown. Distinguish what you inspected from what I reported. Never invent test results, credits, ownership or license terms.
+
+1. If my idea is missing, ask one short question and wait. A sentence is enough for a first proposal. Do not require files at this stage.
+2. Draft a short Markdown proposal in my voice. Use the title “Character proposal — [name]”. Cover who the character is, what just happened, what leads or stays still, what follows later, and one experiment another artist could try. Leave placeholders for a preview, credit and permissions when unknown.
+3. If I have a working study, review each checklist item. Flag any gaps and suggest one specific fix per gap. Check the PNG and its digest, the AnimSpec JSON, the frame generator or signal, a preview, setup details and CHARACTER.md. Use my actual frame rate and loop length. Explain how to test reproducibility if you cannot run it.
+4. Ask about rights for the art and code separately, including display, changes and redistribution. Respect preview-only work. Leave out private files, personal details and secrets. Do not post or upload anything.
+
+Guide: https://github.com/Animspec/character-guide/blob/main/CONTRIBUTING.md`;
+    status.textContent = "";
+  }
+  checks.forEach((check) => check.addEventListener("change", refresh));
+  refresh();
+  $("#copy-prompt").onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(preview.value);
+      status.textContent = "Prompt copied. Paste it into your AI chat.";
+    } catch {
+      $("#review-prompt").open = true;
+      preview.focus();
+      preview.select();
+      status.textContent = "Prompt selected. Use Copy on your device or save it as text.";
+    }
+  };
+  $("#save-prompt").onclick = () => {
+    const link = document.createElement("a");
+    link.download = "animspec-contribution.txt";
+    link.href = URL.createObjectURL(new Blob([preview.value], {type:"text/plain;charset=utf-8"}));
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 3000);
+  };
+}
+setupContributionPrompt();

@@ -775,3 +775,29 @@ footer > div {
   }
 }
 .lesson small[hidden] { display: none; }
+
+.coach {
+  background: #dbf1e8;
+  border-radius: 16px;
+  padding: clamp(20px, 3vw, 32px);
+  scroll-margin-top: 22px;
+}
+.coach .eyebrow { color: var(--teal); }
+.coach h3 { margin: 10px 0; }
+.coach p { max-width: 75ch; margin: 10px 0; }
+.coach .actions { margin: 20px 0; }
+.coach details { padding: 14px 0 0; }
+.coach summary { font-size: 16px; }
+.coach textarea {
+  width: 100%;
+  resize: vertical;
+  font: 15px/1.55 system-ui, sans-serif;
+  padding: 14px;
+  color: var(--ink);
+  margin-top: 12px;
+  border: 1px solid var(--muted);
+  border-radius: 10px;
+}
+.coach .privacy { color: var(--muted); font-size: 14px; margin-bottom: 0; }
+#prompt-status:empty { display:none; }
+#prompt-status { color: #075f55; font-size: 15px; font-weight: 650; }
