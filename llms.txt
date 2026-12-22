@@ -1,0 +1,37 @@
+# AnimSpec Character Field Guide
+
+> A practical guide to designing an original character, rigging transparent artwork and rendering deterministic motion with AnimSpec and @animspec/puppet. The five gallery performances are rendered videos. The sketchbook edits bone placement in the browser.
+
+Start with a gesture. Describe what happened, which part leads and what stays still. Choose a silhouette, rhythm and joint layout that suit the idea. A human figure, seven bones and a four-second loop are all optional.
+
+## Learn and build
+
+- [Field guide](https://animspec.github.io/character-guide/): Draw a pose, rig it, direct a performance and share it.
+- [Motion gallery](https://animspec.github.io/character-guide/#gallery): Five examples with experiments.
+- [Bone sketchbook](https://animspec.github.io/character-guide/#rig): Place joints on a local PNG and export a spec. Keep the image crop and digest in sync.
+- [Motion lessons](https://animspec.github.io/character-guide/#move): Work with oscillator periods, rotation slots, delayed signals and mesh limits.
+- [Pip starter ZIP](https://animspec.github.io/character-guide/pip-starter.zip): One drawing and three moods. Run npm install and npm start in the extracted kit with Node.js 22+.
+- [Motion studies ZIP](https://animspec.github.io/character-guide/motion-studies.zip): Editable drawings, PNGs, specs and one shared host. In studies, run npm install and npm start -- ember, substituting clover or lumi as desired.
+
+## Worked examples
+
+- [Juno’s greeting](https://animspec.github.io/character-guide/#timing): Seven bones. Apply a 65 ms wrist delay to Pip. Juno is preview only. Her artwork and rig are private and no reuse license is supplied.
+- [Pip spec](https://animspec.github.io/character-guide/kit/hello.json): Six bones. A one-second hand wave accompanies a four-second head tilt.
+- [Pip renderer](https://animspec.github.io/character-guide/kit/render.mjs): Register the plugin, validate the spec, load the image and render frames.
+- [Ember spec](https://animspec.github.io/character-guide/studies/ember.json): Five bones. The tail tip follows the base by 150 ms using two input bands.
+- [Clover spec](https://animspec.github.io/character-guide/studies/clover.json): Four bones. The flower inherits stem motion while the pot stays anchored.
+- [Lumi spec](https://animspec.github.io/character-guide/studies/lumi.json): Two bones. Bell stretch, vertical travel and lower mesh sway.
+- [Shared renderer](https://animspec.github.io/character-guide/studies/render.mjs): Use the provided signal generator to reproduce Ember’s timing. Frame time is index divided by 30.
+- [Study notes](https://animspec.github.io/character-guide/studies/README.md): Editing, rendering and encoding steps.
+
+## Rendering references
+
+- [AnimSpec engine guide](https://github.com/Animspec/animspec/blob/main/docs/user-guide.md): These exercises use animspec 1.1.1, creative mode, seed 27 and @napi-rs/canvas 1.0.11.
+- [Puppet plugin](https://github.com/Animspec/puppet): These examples use @animspec/puppet 0.1.0 and ext:puppet/mesh. Use another drawing for a hidden surface or new expression.
+- [AnimSpec AI reference](https://animspec.github.io/animspec/llms.txt): Wider engine documentation.
+
+## Contributing
+
+- [Pitch an original character](https://github.com/Animspec/character-guide/issues/new?template=character.md): One gesture is enough. Proposals are public.
+- [Contribution guide](https://github.com/Animspec/character-guide/blob/main/CONTRIBUTING.md): Share only permitted material, credit creators and distinguish preview rights from redistribution rights.
+- [Handoff template](https://animspec.github.io/character-guide/kit/CHARACTER.md): Document the art, rights, rig, tested versions, frame inputs and limits. For the example loops, compare frame 0 with a repeat and frame 120. Encode frames 0 through 119.

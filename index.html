@@ -8,6 +8,7 @@
       name="description"
       content="Draw an original character, place joints on a PNG, and animate a four-second performance with AnimSpec and puppet. A hands-on guide with a working starter kit."
     />
+    <link rel="alternate" type="text/plain" href="llms.txt" title="Guide for AI assistants" />
     <link rel="icon" href="kit/pip.svg" />
     <link rel="stylesheet" href="style.css" />
     <script defer src="guide.js"></script>
@@ -22,7 +23,7 @@
             <path d="M6 30 19 8h3l12 22h-7L20 17l-7 13Z" fill="#ff815c" />
             <circle cx="20" cy="28" r="3" fill="#ffdf86" /></svg
           >AnimSpec</a
-        ><a href="#draw">Drawing</a><a href="#rig">Rigging</a
+        ><a href="#gallery">Gallery</a><a href="#draw">Drawing</a><a href="#rig">Rigging</a
         ><a href="#move">Motion</a><a href="#share">Sharing</a
         ><a class="repo" href="https://github.com/Animspec/character-guide">GitHub</a>
       </nav>
@@ -82,6 +83,37 @@
           </figcaption>
         </figure>
       </div>
+      <section class="wrap chapter" id="gallery" aria-labelledby="gallery-title">
+        <div class="cast">
+          <div class="pick">
+            <div class="eyebrow">Motion gallery</div>
+            <h2 id="gallery-title">Five ways to <em>move.</em></h2>
+            <div class="portraits" role="group" aria-label="Choose a character">
+              <button data-id="juno" aria-pressed="true"><img src="gallery/juno.webp" alt="" />Juno</button>
+              <button data-id="pip" aria-pressed="false"><img src="gallery/pip.webp" alt="" />Pip</button>
+              <button data-id="ember" aria-pressed="false"><img src="gallery/ember.webp" alt="" />Ember</button>
+              <button data-id="clover" aria-pressed="false"><img src="gallery/clover.webp" alt="" />Clover</button>
+              <button data-id="lumi" aria-pressed="false"><img src="gallery/lumi.webp" alt="" />Lumi</button>
+            </div>
+          </div>
+          <figure class="stage screening">
+            <video id="performance" src="gallery/juno.mp4" poster="gallery/juno.webp" muted playsinline loop controls preload="none" aria-label="Juno, a satellite mechanic, waves in greeting."></video>
+            <figcaption><b id="cast-name">Juno</b><span id="cast-count">7 bones</span> · 4 seconds</figcaption>
+          </figure>
+          <div class="lesson" aria-live="polite">
+            <h3 id="gesture">A wave in two beats</h3>
+            <p id="observation">Juno spots a crewmate. Her forearm leads and her wrist follows 65 milliseconds later. Watch the hand as it changes direction.</p>
+            <p><strong>Try it.</strong> <span id="experiment">Give Pip the same delay, then set it to zero. Which greeting feels more relaxed?</span></p>
+            <a id="exercise" href="#timing">Try Juno’s timing with Pip →</a>
+            <small id="credit">Preview only · Original concept and AI artwork created in ChatGPT. Juno’s source files are private.</small>
+          </div>
+        </div>
+        <div class="invitation">
+          <div><h3>Who should join the cast?</h3>
+          A shy volcano? A moth that conducts an orchestra? Tell us how they move.</div>
+          <a class="btn" href="#contribute">Contribute a character <span>↓</span></a>
+        </div>
+      </section>
       <div class="band">
         <section class="wrap duo" id="draw">
           <div>
@@ -312,7 +344,7 @@ ffmpeg -framerate 30 -i frames/hello/%03d.png -c:v libx264 -pix_fmt yuv420p hell
               </li>
             </ol>
           </details>
-          <details>
+          <details id="timing">
             <summary>Borrow a timing trick from Juno</summary>
             <p>
               In the Juno satellite mechanic study, the forearm leads the wrist
@@ -394,6 +426,16 @@ const values = Float64Array.of(wave(t), wave(t - 0.065))</pre>
             >
           </div>
         </div>
+        <div id="contribute">
+          <h3>Start with a gesture.</h3>
+          <p>Pitch an original character and one movement another artist could learn from.
+            A sentence is enough. Sketches and loops are welcome too. GitHub issues are public,
+            so share only work you have permission to post.</p>
+          <div class="actions">
+            <a class="btn" href="https://github.com/Animspec/character-guide/issues/new?template=character.md">Propose a character on GitHub ↗</a>
+            <a class="btn light" href="https://github.com/Animspec/character-guide/blob/main/CONTRIBUTING.md">Contribution guide</a>
+          </div>
+        </div>
       </section>
     </main>
     <footer>
@@ -403,6 +445,7 @@ const values = Float64Array.of(wave(t), wave(t - 0.065))</pre>
           href="https://github.com/Animspec/animspec/blob/main/docs/user-guide.md"
           >Engine guide</a
         ><a href="https://github.com/Animspec/puppet">Puppet 0.1.0</a
+        ><a href="llms.txt">AI guide</a
         ><a href="#top">Back to top ↑</a>
       </div>
     </footer>

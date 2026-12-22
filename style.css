@@ -242,7 +242,7 @@ figure {
   aspect-ratio: 1;
   z-index: -1;
 }
-video {
+.paper video {
   max-height: 100%;
   width: 100%;
   height: 100%;
@@ -562,7 +562,7 @@ footer a:hover {
   .logo {
     font-size: 21px;
   }
-  nav a:not(.logo, .repo) {
+  nav a:not(.logo, .repo, [href="#gallery"]) {
     display: none;
   }
   .hero,
@@ -650,3 +650,128 @@ footer a:hover {
 #play{display:grid;place-items:center}
 #play:before{content:"";display:block;border-left:13px solid currentColor;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
 #play.running:before{border:0;border-inline:4px solid currentColor;width:5px;height:15px;margin:0}
+
+#gallery,
+#contribute {
+  border-top: 1px solid var(--line);
+}
+.cast {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  grid-template-rows: auto 1fr;
+  column-gap: 7%;
+  row-gap: 28px;
+}
+.screening {
+  grid-area: 1 / 1 / 3 / 2;
+  align-self: center;
+  background: white;
+}
+.screening video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 6 / 7;
+  object-fit: contain;
+}
+.screening video[src="gallery/juno.mp4"] {
+  background: #fcf3d8;
+}
+.screening figcaption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 20px;
+  border-top: 1.5px solid var(--ink);
+  font: 600 13px ui-monospace, monospace;
+  background: #dbf1e8;
+}
+.screening b {
+  margin-right: auto;
+  font: bold 22px Georgia, serif;
+}
+.portraits {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: clamp(5px, 1vw, 14px);
+}
+.portraits button {
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: clamp(12px, 1.2vw, 16px);
+  background: white;
+  padding: 0 0 5px;
+  overflow: hidden;
+}
+.portraits img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  margin-bottom: 4px;
+}
+.portraits [aria-pressed="true"] {
+  background: #ffdd82;
+  color: var(--ink);
+  border-color: var(--ink);
+  box-shadow: 2px 3px var(--ink);
+}
+.portraits button:hover {
+  border-color: var(--ink);
+}
+.lesson p {
+  margin: 10px 0 14px;
+}
+.lesson a {
+  font-weight: 700;
+}
+.lesson small {
+  margin-top: 16px;
+}
+.invitation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: #ffe393;
+  gap: 20px;
+  border-radius: 16px;
+  padding: 28px;
+  margin-top: 48px;
+  border: 1.5px solid var(--ink);
+}
+.invitation h3 {
+  margin-bottom: 6px;
+}
+#contribute {
+  padding-top: 36px;
+}
+#contribute p {
+  max-width: 72ch;
+}
+footer > div {
+  flex-wrap: wrap;
+}
+@media (max-width: 760px) {
+  .cast {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 24px;
+  }
+  .screening {
+    grid-area: auto;
+    width: min(100%, 370px);
+    justify-self: center;
+  }
+  .screening figcaption {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+  .invitation {
+    padding: 20px;
+  }
+  .repo {
+    padding-left: 10px;
+  }
+}
+.lesson small[hidden] { display: none; }

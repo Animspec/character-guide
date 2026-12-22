@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1120" viewBox="0 0 480 560">
+<g stroke="#223d38" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+<!-- A windblown pair of leaves -->
+<path fill="#55b87c" d="M229 424Q240 334 219 213L241 209Q259 341 250 427Z"/>
+<path fill="#319876" d="M236 358Q127 382 85 263Q199 238 236 358Z"/>
+<path fill="#89ce66" d="M249 316Q248 219 392 226Q345 340 249 316Z"/>
+<path fill="none" d="M236 358L130 286M167 311L140 314M191 327L185 302M249 316L353 246M304 278L311 251M286 291L320 293"/>
+<!-- A stitched terracotta pot -->
+<path fill="#de5e37" d="M145 390L163 493Q237 520 317 493L335 390Z"/>
+<path fill="#ff9062" stroke="none" d="M172 413L186 495Q247 511 313 490L325 411Z"/>
+<path fill="#ffbc64" d="M151 366H329Q350 366 348 388Q347 406 331 406H148Q129 406 131 385Q132 367 151 366Z"/>
+<path stroke="#fff1cd" stroke-width="7" fill="none" d="M151 379h54M187 426l4 26"/>
+<path fill="#fff4d8" d="M238 478Q192 447 222 437Q234 434 239 447Q252 427 265 443Q278 457 238 478Z"/>
+<!-- The petals are one painted head. -->
+<g fill="#ffc943">
+<path d="M192 102C189 31 248 19 268 89C311 39 363 85 312 135C385 128 385 190 314 193C371 242 318 289 272 236C284 296 219 313 207 245C169 303 110 270 153 209C82 222 64 164 140 151C76 108 126 54 173 108Z"/>
+<path stroke="#ef852c" fill="none" stroke-width="6" d="M229 69l5 18m74 7-14 19m48 48-18 3m-12 70-15-15m-52 44-4-14m-74 3 12-17m-62-47 15-3m7-66 14 10"/>
+</g>
+<circle cx="231" cy="166" r="79" fill="#ffed9b"/>
+<path fill="none" d="M183 161Q192 141 202 161M254 161Q265 142 274 161"/>
+<path fill="#f57260" d="M209 178Q228 186 250 177Q245 209 231 208Q213 206 209 178Z"/>
+<g fill="#ff9776" stroke="none"><ellipse cx="186" cy="179" rx="13" ry="8"/><ellipse cx="273" cy="179" rx="13" ry="8"/></g>
+<path d="M218 165h1m9 3h1m9-3h1" stroke="#ce7733" stroke-width="3"/>
+</g></svg>

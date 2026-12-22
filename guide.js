@@ -296,3 +296,108 @@ $("#download").onclick = () => {
   status("Use hello.json and your original PNG in a copy of the starter kit.");
 };
 load();
+
+const studyDownload = [
+  "motion-studies.zip",
+  "Download Ember, Clover and Lumi ↓",
+];
+const studies = {
+  juno: {
+    bones: 7,
+    title: "A wave in two beats",
+    observation:
+      "Juno spots a crewmate. Her forearm leads and her wrist follows 65 milliseconds later. Watch the hand as it changes direction.",
+    experiment:
+      "Give Pip the same delay, then set it to zero. Which greeting feels more relaxed?",
+    exercise: ["#timing", "Try Juno’s timing with Pip →"],
+    alt: "Juno, a satellite mechanic, waves in greeting.",
+  },
+  pip: {
+    bones: 6,
+    title: "One robot, two rhythms",
+    observation:
+      "Pip greets a friend across the station. The yellow glove waves four times while the head completes one slow tilt and return.",
+    experiment:
+      "In hello.json, change the hand’s r4 period from 1 to 2. Does Pip seem more patient now?",
+    exercise: ["pip-starter.zip", "Download Pip’s starter kit ↓"],
+    alt: "Pip, a teal courier robot, tilts its head and waves.",
+  },
+  ember: {
+    bones: 5,
+    title: "A tail with follow-through",
+    observation:
+      "Ember hears a twig snap. The fox’s paws stay planted while the tip of the tail follows its base by 150 milliseconds.",
+    experiment:
+      "In render.mjs, change wave(t - 0.15) to wave(t). Watch how the tail turns at each end of its swing.",
+    exercise: studyDownload,
+    alt: "Ember, a seated red fox, swishes a white-tipped tail.",
+  },
+  clover: {
+    bones: 4,
+    title: "A bow from the stem",
+    observation:
+      "Clover leans toward the morning sun. The flower rides along with the stem, then adds a tilt of its own. The pot anchors the pose.",
+    experiment:
+      "Set r2’s output to [0, 0] in clover.json. How much of the bow comes from the stem alone?",
+    exercise: studyDownload,
+    alt: "Clover, a smiling yellow flower, leans from side to side in a pot.",
+  },
+  lumi: {
+    bones: 2,
+    title: "A pulse and a drift",
+    observation:
+      "Lumi floats on a current. The bell pulses twice during one slow rise and fall. A sway across the lower mesh lets five ribbons trail behind.",
+    experiment:
+      "Set swayAmount to 0 in lumi.json. Watch the ribbons to see which part of the movement gives the water its feel.",
+    exercise: studyDownload,
+    alt: "Lumi, a lilac jellyfish, pulses as five ribbons sway.",
+  },
+};
+const film = $("#performance");
+const portraits = document.querySelectorAll(".portraits button");
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const credit = $("#credit");
+const exercise = $("#exercise");
+let inView = false;
+let pausedByUser = false;
+function playFilm() {
+  if (inView && !pausedByUser && !reducedMotion.matches) {
+    film.play().catch(() => {});
+  }
+}
+film.onpause = () => {
+  if (inView && film.paused && film.readyState) pausedByUser = true;
+};
+film.onplay = () => (pausedByUser = false);
+new IntersectionObserver(([entry]) => {
+  inView = entry.isIntersecting;
+  if (inView) playFilm();
+  else film.pause();
+}).observe(film);
+portraits.forEach((button) => {
+  button.onclick = () => {
+    const id = button.dataset.id;
+    const study = studies[id];
+    portraits.forEach((item) =>
+      item.setAttribute("aria-pressed", String(item === button)),
+    );
+    film.poster = "gallery/" + id + ".webp";
+    film.src = id === "pip" ? "hello.mp4" : "gallery/" + id + ".mp4";
+    film.setAttribute("aria-label", study.alt);
+    $("#cast-name").textContent = button.textContent.trim();
+    $("#cast-count").textContent = study.bones + " bones";
+    $("#gesture").textContent = study.title;
+    $("#observation").textContent = study.observation;
+    $("#experiment").textContent = study.experiment;
+    exercise.href = study.exercise[0];
+    exercise.textContent = study.exercise[1];
+    exercise.toggleAttribute("download", id !== "juno");
+    credit.hidden = id !== "juno";
+    playFilm();
+  };
+});
+function revealTiming() {
+  if (location.hash === "#timing") $("#timing").open = true;
+}
+window.addEventListener("hashchange", revealTiming);
+revealTiming();

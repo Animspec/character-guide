@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1120" viewBox="0 0 480 560">
+<g stroke="#342e68" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<!-- Trailing ribbons -->
+<path fill="#9d87f9" d="M138 246C193 349 39 378 124 463Q145 482 132 447C104 379 223 343 185 253ZM284 247C243 377 390 364 339 478Q333 504 361 486C451 378 289 334 329 244Z"/>
+<path fill="#a6e5ff" d="M213 262C284 356 148 401 238 495Q248 502 248 488C206 404 303 357 253 264Z"/>
+<path fill="#f7a0db" d="M190 253Q213 291 199 327Q179 359 187 395Q189 405 173 400Q137 389 165 332Q179 304 164 248ZM278 245Q241 298 285 361Q310 392 304 427Q299 446 320 436Q350 402 316 352Q281 294 309 248Z"/>
+<path fill="none" stroke="#fff1ea" stroke-width="5" d="M119 374q11-16 25-36M370 429q1 11-6 24M245 354l-9 22"/>
+<!-- Bell -->
+<path fill="#9e85fa" d="M63 238C70 22 346 1 399 177Q427 266 388 278Q359 301 330 276Q287 320 247 286Q197 317 159 279Q119 309 96 277Q60 277 63 238Z"/>
+<path fill="#cbb4ff" stroke="none" d="M72 218C103 9 365 39 390 175Q394 215 365 243Q330 269 306 250Q265 287 237 264Q186 292 159 255Q124 284 101 256Q71 255 72 218Z"/>
+<path fill="#ffcbf5" stroke="none" d="M89 170Q119 77 220 73Q327 73 367 149Q312 93 234 129Q174 155 147 142Q115 136 89 170Z"/>
+<g fill="#fff2fc" stroke="none"><ellipse cx="140" cy="137" rx="24" ry="12" transform="rotate(-34 140 137)"/><circle cx="173" cy="119" r="8"/><circle cx="315" cy="144" r="6"/><circle cx="331" cy="157" r="4"/></g>
+<g fill="#342e68"><ellipse cx="163" cy="196" rx="14" ry="19"/><ellipse cx="304" cy="196" rx="14" ry="19"/></g>
+<g fill="white" stroke="none"><circle cx="158" cy="191" r="6"/><circle cx="299" cy="191" r="6"/></g>
+<path fill="none" d="M211 215Q225 233 235 217Q244 232 258 215"/>
+<path fill="#ffe087" stroke-width="3" d="M240 126Q245 147 262 150Q241 154 240 176Q237 154 218 150Q237 147 240 126Z"/>
+<g fill="#f479b1" stroke="none"><ellipse cx="128" cy="222" rx="19" ry="10"/><ellipse cx="340" cy="222" rx="19" ry="10"/></g>
+</g></svg>

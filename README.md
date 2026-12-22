@@ -5,3 +5,13 @@
 Design a pose, place bones on your own PNG, and explore three performances rendered with AnimSpec and the puppet plugin. The sketchbook runs in the browser and keeps selected files on the device.
 
 This branch contains a static GitHub Pages site. For local testing, run `python3 -m http.server 8088` from this directory and open http://localhost:8088. The editable exercise lives in kit/. Its README covers rendering. Keep the ZIP and three example films in sync with the exercise.
+
+## Explore the cast
+
+[Watch Juno, Pip, Ember, Clover and Lumi](https://animspec.github.io/character-guide/#gallery). Juno is a rendered demonstration only. Her original concept and AI artwork were created in ChatGPT. Her source artwork and rig are private. [Download the three motion studies](https://animspec.github.io/character-guide/motion-studies.zip) or [read the exercise notes](studies/README.md).
+
+[Pitch a character](https://github.com/Animspec/character-guide/issues/new?template=character.md) with a single gesture. Artists and developers can use the [contribution guide](CONTRIBUTING.md) and [character template](kit/CHARACTER.md).
+
+## AI reference and maintenance
+
+The [AI guide](https://animspec.github.io/character-guide/llms.txt) is also available at [llm.txt](https://animspec.github.io/character-guide/llm.txt). Keep both files identical with `cp llms.txt llm.txt`. After editing a motion study, regenerate its film and poster, then rebuild the download with `zip -q motion-studies.zip studies/*.{svg,png,json,mjs,md}` in Bash from a clean tree.
