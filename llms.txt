@@ -4,6 +4,12 @@
 
 Start with a gesture. Describe what happened, which part leads and what stays still. Choose a silhouette, rhythm and joint layout that suit the idea. A human figure, seven bones and a four-second loop are all optional.
 
+## Style and staging
+
+- [Cartoon eras](https://animspec.github.io/character-guide/staging/): Ask which shapes, timing and set the artist wants. The Pen pack accepts hose, midcentury, saturday and modern. The 1920s, 1940s, 1960s, 1970s, 1980s, 2000s and 2020s studies are custom drawing directions. Identify any approximation. Never invent an era key.
+- [Anime](https://animspec.github.io/character-guide/staging/#anime): Decline the unsupported Pen pack key, not the art direction. Use a head model for anime-style close-ups. A painted puppet can tilt or breathe. Supply extra drawings for hidden surfaces, expression changes and large turns.
+- [Backgrounds](https://animspec.github.io/character-guide/staging/#backgrounds): In the Pip starter, npm start -- hello --station puts the mesh between two static image layers. Use 600 × 700 PNGs for the set and transparent foreground. Keep both outside the character mesh. Document the rights and checksums of each file.
+
 ## Learn and build
 
 - [Field guide](https://animspec.github.io/character-guide/): Draw a pose, rig it, direct a performance and share it.

@@ -5,6 +5,17 @@
 Design a pose, place bones on your own PNG, and explore three performances rendered with AnimSpec and the puppet plugin. The sketchbook runs in the browser and keeps selected files on the device.
 
 This branch contains a static GitHub Pages site. For local testing, run `python3 -m http.server 8088` from this directory and open http://localhost:8088. The editable exercise lives in kit/. Its README covers rendering. Keep the ZIP and three example films in sync with the exercise.
+Rebuild the starter from the repository root with
+`zip -X pip-starter.zip kit/*.{md,json,mjs,svg,png} -x kit/package-lock.json` in Bash.
+Check the archive inventory and test from a clean extraction before sharing.
+
+## Direct the look and the set
+
+[Compare eleven takes on a station clock](https://animspec.github.io/character-guide/staging/).
+Four decades have matching Pen recipes. The other seven are drawing exercises. The guide covers
+[anime portraits and pose changes](https://animspec.github.io/character-guide/staging/#anime)
+and a [three-layer background exercise](https://animspec.github.io/character-guide/staging/#backgrounds).
+In the starter kit, run `npm start -- hello --station` to render Pip between the train and a suitcase.
 
 ## Explore the cast
 
