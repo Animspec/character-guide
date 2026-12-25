@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700" viewBox="0 0 600 700">
+  <title>Near luggage on a platform trolley</title>
+  <g transform="translate(426 543) rotate(5)" stroke="#163639" stroke-width="7" stroke-linejoin="round">
+    <path d="M59 0v-26q0-11 11-11h49q11 0 11 11V0" fill="none" stroke-width="12"/>
+    <rect width="211" height="151" rx="19" fill="#ac4836"/>
+    <rect width="186" height="151" rx="19" fill="#e27f42"/>
+    <path d="M0 48h186M186 48h25M32 1v148m116 0V1" fill="none"/>
+    <path d="M33 3v145M148 3v145" stroke="#593937" stroke-width="13"/>
+    <rect x="73" y="30" width="40" height="31" rx="5" fill="#ffce64"/>
+    <circle cx="93" cy="46" r="4" fill="#163639" stroke="none"/>
+    <g transform="translate(88 100) rotate(-18)">
+      <rect x="-30" y="-16" width="60" height="32" rx="5" fill="#fff2c7" stroke-width="4"/>
+      <path d="M-21 5 -5-8 3-1 12-8 22 5Z" stroke="none" fill="#287675"/>
+    </g>
+  </g>
+  <path d="M0 667h600v33H0Z" fill="#274b4c"/>
+  <path d="M0 671h600" stroke="#517573" stroke-width="5"/>
+</svg>

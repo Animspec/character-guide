@@ -16,6 +16,8 @@ Describe what just happened and how the character responds.
 - Slot order, bone names, parents and intended ranges
 - Which part stays still and which part leads
 - Poses that need another drawing
+- Style reference, actual rendering technique and any approximation
+- Background and foreground files, layer order, crop, checksums and separate credits
 
 ## Reproduce a performance
 

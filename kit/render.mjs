@@ -27,6 +27,29 @@ if (
       mood +
       " --update-art",
   );
+const station = process.argv.includes("--station");
+const assets = { pip: png };
+if (station) {
+  // Static scenery uses the full frame. Only Pip goes through the puppet mesh.
+  for (const name of ["station", "luggage"]) {
+    const data = readFileSync(name + ".png");
+    const image = await loadImage(data);
+    const { width, height } = image;
+    if (width !== 600 || height !== 700)
+      throw Error(name + ".png must be 600 × 700 pixels.");
+    assets[name] = image;
+    input.assets[name] = {
+      width,
+      height,
+      sha256: createHash("sha256").update(data).digest("hex"),
+    };
+  }
+  const still = (asset) => ({
+    type: "image", asset, colour: "asset", drive: "none",
+    fit: "contain", smoothing: "smooth",
+  });
+  input.layers = [still("station"), ...input.layers, still("luggage")];
+}
 const { spec, valid, errors, dropped } = validateAnimSpec(input);
 if (!valid || errors.length || dropped.length)
   throw Error(JSON.stringify({ errors, dropped }));
@@ -35,6 +58,8 @@ const dims = {
   height: 700,
 };
 if (dims.width > 4096) throw Error("Choose a less panoramic image.");
+if (station && dims.width !== 600)
+  throw Error("Use a 6:7 character crop with the station exercise.");
 const ctx = createCanvas(dims.width, dims.height).getContext("2d");
 const values = new Float64Array(8).fill(0.5);
 function render(index) {
@@ -50,15 +75,17 @@ function render(index) {
     creative: true,
     seed: 27,
     reducedFlicker: true,
-    assets: { pip: png },
+    assets,
     onLayerError: (_, e) => {
       throw e;
     },
   });
   return ctx.canvas.toBuffer("image/png");
 }
-const dir = "frames/" + mood;
+const dir = "frames/" + mood + (station ? "-station" : "");
 mkdirSync(dir, { recursive: true });
+if (station)
+  writeFileSync(dir + "/scene.json", JSON.stringify(input, null, 2) + "\n");
 const first = render(0);
 for (let i = 0; i < 120; i++) {
   const frame = render(i);

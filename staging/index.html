@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cartoon eras and backgrounds · AnimSpec Character Field Guide</title>
+    <meta
+      name="description"
+      content="Explore eleven takes on one cartoon clock, learn when anime needs another drawing, and build a station scene with three layers."
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="studio.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to exercises</a>
+    <header>
+      <nav class="wrap" aria-label="Field guide">
+        <a class="logo" href="../">← Field guide</a>
+        <a href="#eras">Eras</a><a href="#anime">Anime</a><a href="#backgrounds">Backgrounds</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap lesson" id="eras">
+        <div class="eyebrow"><i></i> Drawing exercise &nbsp; / &nbsp; 01</div>
+        <h1>One clock. <em>Eleven looks.</em></h1>
+        <p class="lead">
+          The station clock sees the last train leave early. How would you draw that split second of
+          surprise? Pick a decade to change the shape, the timing and the set.
+        </p>
+        <div id="decades" role="group" aria-label="Choose a decade"></div>
+        <div class="plate">
+          <div id="art"></div>
+          <div id="notes" aria-live="polite" aria-atomic="true">
+            <div class="eyebrow" id="kind"></div>
+            <h2 id="look"></h2>
+            <dl>
+              <dt>Draw</dt>
+              <dd id="drawing"></dd>
+              <dt>Move</dt>
+              <dd id="motion"></dd>
+              <dt>Stage</dt>
+              <dd id="set"></dd>
+            </dl>
+            <p id="route"></p>
+          </div>
+        </div>
+        <noscript
+          >Enable JavaScript for the clock studies. The links to the drawing rules and the station
+          download below work without JavaScript.</noscript
+        >
+        <p class="note">
+          These original SVG sketches suggest one approach per decade. Artists used many styles at once.
+          The four built-in
+          <a
+            href="https://github.com/Animspec/animspec-skills/blob/main/skills/animspec-character/references/eras.md"
+            >Pen era recipes</a
+          >
+          are <code>hose</code>, <code>midcentury</code>, <code>saturday</code> and <code>modern</code>.
+          The sketches illustrate design choices. They are not generated Pen packs.
+        </p>
+        <details>
+          <summary>How to use a custom study in a project</summary>
+          <p>
+            For a close match, draw the character from scratch and place bones on a transparent PNG in
+            the <a href="../#rig">sketchbook</a>. Supply separate drawings for any pose that reveals
+            hidden parts. For a Pen approximation, follow the suggested recipe’s construction rules and
+            borrow the study’s timing and scenery. Label the approximation in your design notes. A name
+            like <code>1980s</code> is invalid as a <code>meta.era</code> value.
+          </p>
+          <p>
+            To propose a new recipe, bring an original drawing, a reusable rule for its shapes and lines,
+            a gesture and a short tested example. Changing a page colour alone leaves the same
+            construction.
+          </p>
+        </details>
+      </section>
+      <section class="band" id="anime">
+        <div class="wrap lesson">
+          <div class="eyebrow">02 &nbsp; / &nbsp; Choose a technique</div>
+          <h2>What about <em>anime?</em></h2>
+          <p class="lead">
+            Anime spans many decades and drawing traditions. The Pen pack tool rejects
+            <code>era: "anime"</code> because it has no matching construction rules or validator. You can
+            still plan an anime-style shot.
+          </p>
+          <div class="columns">
+            <article>
+              <h3>A quiet close-up</h3>
+              <p>
+                Draw front, three-quarter and profile views from
+                <a
+                  href="https://github.com/Animspec/animspec-skills/blob/main/skills/animspec-character/references/head-model.md"
+                  >one head model</a
+                >. Compare the eye line and lip-to-chin gap. Draw a new closed lid for a blink. Let the
+                gaze lead a small head tilt.
+              </p>
+            </article>
+            <article>
+              <h3>A painted portrait</h3>
+              <p>
+                Use <a href="https://github.com/Animspec/puppet">Puppet</a> for a breath, small nod or
+                hair sway. Its mesh moves pixels in one painting. A turn that exposes a second cheek
+                needs new art. Check the far eye and jaw before adding more movement.
+              </p>
+            </article>
+            <article>
+              <h3>A wide action shot</h3>
+              <p>
+                Sketch the hardest change of pose first. Use additional keys or a drawn sequence for a
+                spin, crossing limbs or a coat opening. If you only have a portrait, cut to the train
+                pulling away and return to a new reaction pose.
+              </p>
+            </article>
+          </div>
+          <p class="note">
+            <strong>When directing an agent</strong> &nbsp; Ask which part must change on screen. Offer a
+            supported technique and name the extra drawings it needs. Keep the requested style.
+            Substituting a Saturday-morning preset changes the brief.
+          </p>
+        </div>
+      </section>
+      <section class="wrap lesson" id="backgrounds">
+        <div class="eyebrow">03 &nbsp; / &nbsp; Set the scene</div>
+        <h2>Put Pip on the <em>platform.</em></h2>
+        <p class="lead">
+          A courier spots a friend across the station. Switch off each layer, then rebuild the shot from
+          back to front. Can you still read the wave?
+        </p>
+        <div class="bench">
+          <figure>
+            <div class="stack" aria-label="Station layer preview" role="img">
+              <img src="../kit/station.png" id="rear" alt="" />
+              <img src="../kit/pip.png" id="actor" alt="" />
+              <img src="../kit/luggage.png" id="front" alt="" />
+            </div>
+            <figcaption>Static layout study · 600 × 700 stage</figcaption>
+          </figure>
+          <div>
+            <fieldset>
+              <legend class="eyebrow">Visible layers</legend>
+              <label
+                ><input type="checkbox" checked aria-controls="rear" />1. Station
+                <code>station.png</code></label
+              >
+              <p>
+                Place the horizon below the gesture. Keep the clock clear of Pip’s head. The platform
+                shadow anchors both feet.
+              </p>
+              <label
+                ><input type="checkbox" checked aria-controls="actor" />2. Courier
+                <code>pip.png</code></label
+              >
+              <p>
+                Keep transparent space around the glove. Only this layer uses the puppet mesh. Baking the
+                scenery into Pip would bend the train during the wave.
+              </p>
+              <label
+                ><input type="checkbox" checked aria-controls="front" />3. Suitcase
+                <code>luggage.png</code></label
+              >
+              <p>
+                A small overlap at the shoe brings the case closer. Keep the face and the hand visible
+                through the full reach.
+              </p>
+            </fieldset>
+            <a class="btn" href="../pip-starter.zip" download>Download Pip and the set ↓</a>
+          </div>
+        </div>
+        <h3>Render the four-second loop</h3>
+        <p>Extract the ZIP. In the folder with <code>package.json</code>, use Node.js 22 or later.</p>
+        <pre><code>npm install
+npm start -- hello --station</code></pre>
+        <p>
+          Open <code>frames/hello-station/</code> for the 120 frames and <code>scene.json</code>. The
+          command renders all three layers. The browser switches only change the layout study. Compare
+          the plain loop with <code>npm start</code>.
+        </p>
+        <details>
+          <summary>Swap in your own background</summary>
+          <ol>
+            <li>
+              Work on a copy. Replace <code>station.png</code> with an opaque 600 × 700 PNG. Place the
+              ground near y = 628 for Pip’s boots. A light sky behind the hand helps separate fingers
+              from distant shapes.
+            </li>
+            <li>
+              Replace <code>luggage.png</code> with a transparent PNG of the same size. Leave it entirely
+              transparent for an open foreground. Keep the character artwork and its crop intact.
+            </li>
+            <li>
+              Run the station command again. It reads the new files, records their digests and places the
+              two static <code>image</code> layers around the puppet. Inspect the widest wave and the
+              transition from frame 119 back to 0.
+            </li>
+          </ol>
+          <p>
+            For a flat backdrop, run the plain loop and choose <code>"white"</code> or
+            <code>"black"</code> for <code>background</code> in a copy of the mood JSON. A full station
+            image covers that fill.
+          </p>
+        </details>
+        <p><a href="../#share">Document your art, permissions and tested shot →</a></p>
+      </section>
+    </main>
+  </body>
+</html>
