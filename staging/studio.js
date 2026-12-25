@@ -178,9 +178,7 @@ function clock(i) {
         ${hand(i === 3 || i === 6 ? 403 : 390, i === 3 || i === 6 ? 72 : 123, 1)}
         <path d="M220 90V52M189 52Q220 24 251 52Z" fill="${accent}"/>
         ${[2, 3, 10].includes(i) ? `<path d="${body}" transform="translate(15 10)" fill="${i === 3 ? "#df7651" : ink}" stroke="none"/>` : ""}
-        <path d="${body}" fill="${i === 10 ? '<path d="M116 127l21-5m-6 13 21-6m131-17 14 6m-31 151 32-10m-164-11 17 7m-21-17 23 8m122-135 13 5" stroke="#d97a5a" stroke-width="4"/>' : ""}
-        ${i === 4 ? '<path d="M145 159L198 147M242 147L295 159" stroke-width="9"/>' : ""}
-        ${[1, 2, 6, 7, 8].includes(i) ? accent : face}"/>
+        <path d="${body}" fill="${[1, 2, 6, 7, 8].includes(i) ? accent : face}"/>
         ${i === 10 ? '<path d="M116 127l21-5m-6 13 21-6m131-17 14 6m-31 151 32-10m-164-11 17 7m-21-17 23 8m122-135 13 5" stroke="#d97a5a" stroke-width="4"/>' : ""}
         ${i === 4 ? '<path d="M145 159L198 147M242 147L295 159" stroke-width="9"/>' : ""}
         ${[1, 2, 6, 7, 8].includes(i) ? `<ellipse cx="220" cy="190" rx="94" ry="96" fill="${face}"/>` : ""}
