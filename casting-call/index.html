@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Casting Call · AnimSpec Character Field Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="deck.js"></script>
+  <body>
+    <main>
+      <header>
+        <a href="../#gallery">← Character Field Guide</a
+        ><a href="../staging/">Cartoon eras →</a
+        ><span>Concepts &nbsp; 01–20</span>
+      </header>
+      <h1>Casting <em>Call</em></h1>
+      <p>
+        Eleven decades. Twenty leads. Pick a character, study the gag and copy a
+        prompt to invent a new lead. Every scene has an animal, a person and a
+        period object. Any one can take the lead.
+      </p>
+      <a href="briefs.json" download="AnimSpec-Casting-Call.json"
+        >Download all 20 briefs (JSON)</a
+      >
+      <nav aria-label="Select examples">
+        <select disabled id="era" aria-label="Decade">
+          <option value="">All decades</option></select
+        ><select disabled id="kind" aria-label="Lead type">
+          <option value="">All leads</option>
+          <option value="animal">Animals</option>
+          <option value="human">Humans</option>
+          <option value="object">Objects</option></select
+        ><button disabled class="pick" id="draw">Draw a random brief</button
+        ><button disabled id="blind">Blind draw</button
+        ><button disabled id="reset">Reset</button
+        ><b id="total" aria-live="polite"></b>
+      </nav>
+      <div id="empty" role="status">
+        No lead in this combination. Choose another decade or reset the filters.
+      </div>
+      <div id="grid"></div>
+      <noscript
+        >Enable JavaScript for the interactive cards or download the JSON
+        above.</noscript
+      >
+      <section>
+        <b>Compare two models</b>
+        <p>
+          Use “Blind draw” to get a scene without the example answer. Give each
+          model the same prompt. Award one point each for a distinct silhouette,
+          a clear motive, a readable silent gag, believable contact and a
+          background that keeps the action visible. Score out of five. Compare
+          their choices with the original card.
+        </p>
+        <p>
+          Four decades have matching Pen recipes. The others suggest custom
+          drawing exercises. These are writing prompts for character design. You
+          can take a design to the <a href="../#rig">bone sketchbook</a> once
+          you have drawn it.
+        </p>
+      </section>
+    </main>
+    <dialog id="box" aria-labelledby="name">
+      <div class="line"><b>LLM prompt</b><button id="close">Close</button></div>
+      <h3 id="name"></h3>
+      <select id="mode" aria-label="Prompt type">
+        <option value="new">Invent a new lead</option>
+        <option value="blind">Blind test</option>
+        <option value="animal">Recast with the animal</option>
+        <option value="human">Recast with the person</option>
+        <option value="object">Recast with the object</option>
+      </select>
+      <textarea aria-label="Editable prompt" id="copytext"></textarea>
+      <div class="btns">
+        <button class="pick" id="copy">Copy prompt</button
+        ><span id="status" role="status"></span>
+      </div>
+    </dialog>
+  </body>
+</html>

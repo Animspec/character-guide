@@ -17,6 +17,13 @@ Four decades have matching Pen recipes. The other seven are drawing exercises. T
 and a [three-layer background exercise](https://animspec.github.io/character-guide/staging/#backgrounds).
 In the starter kit, run `npm start -- hello --station` to render Pip between the train and a suitcase.
 
+## Casting Call
+
+[Draw a character brief](https://animspec.github.io/character-guide/casting-call/) or [read the JSON](casting-call/briefs.json).
+The 20 writing prompts cover 11 decades with an animal, human and object in each setting. Use Blind draw to compare two models with the same prompt, or recast a scene to change who drives the action. The page builds prompts locally. You decide where to paste them.
+
+Serve the guide over HTTP as described above. The deck reads `casting-call/briefs.json` directly. Keep a stable ID per example, match the role to the chosen cast member and use `null` for custom studies. To check an edit, try a random draw, a blind draw and all three recasts, then compare the downloaded JSON with the source.
+
 ## Explore the cast
 
 [Watch Juno, Pip, Ember, Clover and Lumi](https://animspec.github.io/character-guide/#gallery). Juno is a rendered demonstration only. Her original concept and AI artwork were created in ChatGPT. Her source artwork and rig are private. [Download the three motion studies](https://animspec.github.io/character-guide/motion-studies.zip) or [read the exercise notes](studies/README.md).
