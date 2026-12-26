@@ -5,9 +5,11 @@
 Design a pose, place bones on your own PNG, and explore three performances rendered with AnimSpec and the puppet plugin. The sketchbook runs in the browser and keeps selected files on the device.
 
 This branch contains a static GitHub Pages site. For local testing, run `python3 -m http.server 8088` from this directory and open http://localhost:8088. The editable exercise lives in kit/. Its README covers rendering. Keep the ZIP and three example films in sync with the exercise.
-Rebuild the starter from the repository root with
-`zip -X pip-starter.zip kit/*.{md,json,mjs,svg,png} -x kit/package-lock.json` in Bash.
-Check the archive inventory and test from a clean extraction before sharing.
+Run `python3 package-exercises.py` from the repository root to rebuild both downloads with their licenses. Use `python3 package-exercises.py --check` to check the inventory and file contents. Test from a clean extraction before sharing.
+
+## Licensing and reuse
+
+The original code is licensed under [Apache 2.0](LICENSE). Guide text, exercises, the Pip, Ember, Clover and Lumi studies and the 20 Casting Call briefs and illustrations are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent the contributors hold the rights. Juno is preview only, including her thumbnail and film. AnimSpec logos and branding are reserved. See [Licensing & reuse](https://animspec.github.io/character-guide/licensing.html) for scope, exceptions and a credit example.
 
 ## Direct the look and the set
 
@@ -38,4 +40,4 @@ Serve the guide over HTTP as described above. The deck reads `casting-call/brief
 
 ## AI reference and maintenance
 
-The [AI guide](https://animspec.github.io/character-guide/llms.txt) is also available at [llm.txt](https://animspec.github.io/character-guide/llm.txt). Keep both files identical with `cp llms.txt llm.txt`. After editing a motion study, regenerate its film and poster, then rebuild the download with `zip -q motion-studies.zip studies/*.{svg,png,json,mjs,md}` in Bash from a clean tree.
+The [AI guide](https://animspec.github.io/character-guide/llms.txt) is also available at [llm.txt](https://animspec.github.io/character-guide/llm.txt). Keep both files identical with `cp llms.txt llm.txt`. After editing a motion study, regenerate its film and poster, then rebuild both downloads as described above.
