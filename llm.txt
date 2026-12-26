@@ -6,7 +6,7 @@ Start with a gesture. Describe what happened, which part leads and what stays st
 
 ## Casting Call
 
-[Draw a brief](https://animspec.github.io/character-guide/casting-call/) or [read the 20 concepts](https://animspec.github.io/character-guide/casting-call/briefs.json). Use one example at a time. For a blind comparison, provide only the decade, direction, recipe, setting, cast and chosen lead type. Ask for a new silhouette, motive, three poses, a silent ending and a movement check. Keep the example answer out of the prompt. A null pen_recipe means custom art direction. These briefs contain no artwork or rigs.
+[Draw a brief](https://animspec.github.io/character-guide/casting-call/) or [read the 20 concepts](https://animspec.github.io/character-guide/casting-call/briefs.json). Use one example at a time. For a blind comparison, provide only the decade, direction, recipe, setting, cast and chosen lead type. Ask for a new silhouette, motive, three poses, a silent ending and a movement check. Keep the example answer out of the prompt. A null pen_recipe means custom art direction. The site shows AI-generated concept stills. The JSON contains only writing briefs. For a blind test, omit the stills. Create original artwork and rigs separately.
 
 ## Style and staging
 

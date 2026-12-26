@@ -242,3 +242,108 @@ dialog {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Leave a few pixels around each sheet seam outside the viewport. */
+.portrait {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  width: 100%;
+  background: #eae4d6;
+}
+.portrait img {
+  position: absolute;
+  width: 201.6%;
+  height: 201.6%;
+  max-width: none;
+}
+.nw,
+.ne {
+  top: 0;
+}
+.sw,
+.se {
+  bottom: 0;
+}
+.nw,
+.sw {
+  left: 0;
+}
+.ne,
+.se {
+  right: 0;
+}
+.portrait.unavailable {
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+article > button.preview {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  cursor: zoom-in;
+}
+.preview:focus-visible {
+  outline-offset: -4px;
+}
+.zoom {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #163639ef;
+  color: white;
+  font-size: 13px;
+}
+.preview:hover .zoom {
+  background: #096f68;
+}
+#viewer {
+  width: min(95%, 830px, calc(120dvh - 140px));
+  min-width: min(95%, 290px);
+  padding: 14px;
+}
+#viewer::backdrop,
+#box.blind::backdrop {
+  background: #10272af7;
+}
+#art-stage {
+  margin: 12px 0;
+}
+#art-stage .portrait,
+#sample .portrait {
+  border-radius: 6px;
+}
+#viewer button {
+  padding: 8px 10px;
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 12px;
+}
+.identity h3 {
+  margin: 0;
+}
+#sample:not(:empty) {
+  width: 30%;
+  flex: none;
+}
+#sample:empty {
+  display: none;
+}
+@media (max-width: 500px) {
+  .identity h3 {
+    font-size: 26px;
+  }
+  #viewer button {
+    font-size: 14px;
+    padding: 7px;
+  }
+}
