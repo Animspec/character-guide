@@ -1,0 +1,425 @@
+{
+  "instruction": "Create one original cartoon lead. Use the example to understand the era and the acting problem. Change the name, silhouette, motive and ending. Keep the lead type, decade and location. Give the new lead one feature that must stay consistent. Describe a four-second silent shot in three poses, the background and foreground, and a specific way to check the movement. State which parts move separately and whether another drawing is needed. Use a valid Pen recipe only when supplied. A null recipe means custom art direction. Return a short concept for review.",
+  "examples": [
+    {
+      "decade": "1920s",
+      "title": "The missing ending",
+      "direction": "Ink on warm paper. Leave white gaps around the action and hold the punch line like a silent film intertitle.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a moth",
+        "human": "a cinema projectionist",
+        "object": "a hand-cranked projector"
+      },
+      "background": "A white beam cuts through a black booth.",
+      "foreground": "Keep a reel rim low in one corner.",
+      "kind": "animal",
+      "name": "Flit",
+      "role": "a moth",
+      "motivation": "She wants top billing.",
+      "design": "A nib-shaped body and two enormous inkblot wings, one with a white star.",
+      "action": "Darts into the beam, spreads her wings into a giant shadow, then bows to an empty room.",
+      "check": "The shadow bows with her. The star stays on the same wing.",
+      "id": "01"
+    },
+    {
+      "decade": "1920s",
+      "title": "The missing ending",
+      "direction": "Ink on warm paper. Leave white gaps around the action and hold the punch line like a silent film intertitle.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a moth",
+        "human": "a cinema projectionist",
+        "object": "a hand-cranked projector"
+      },
+      "background": "A white beam cuts through a black booth.",
+      "foreground": "Keep a reel rim low in one corner.",
+      "kind": "human",
+      "name": "Alba Spool",
+      "role": "a cinema projectionist",
+      "motivation": "She wants to save the screening without anyone noticing.",
+      "design": "A long black vest, rolled sleeves and a single spiral curl.",
+      "action": "Catches a film loop on one elbow, feeds it back and keeps cranking with the other hand.",
+      "check": "The crank hand stays on its circular path.",
+      "id": "02"
+    },
+    {
+      "decade": "1930s",
+      "title": "The last fare",
+      "direction": "Rubber hose. Use round masses, pie-cut pupils, even black lines and a bouncing rhythm in greyscale.",
+      "pen_recipe": "hose",
+      "cast": {
+        "animal": "a tap-dancing walrus",
+        "human": "a streetcar conductor",
+        "object": "a mechanical fare box"
+      },
+      "background": "Three grey window shapes slide behind the riders.",
+      "foreground": "Put the entry rail on the far left.",
+      "kind": "animal",
+      "name": "Wally Toll",
+      "role": "a tap-dancing walrus",
+      "motivation": "He is one penny short and hopes a dance will do.",
+      "design": "A round black belly, two short ivory tusks and shiny little shoes.",
+      "action": "Taps twice, shakes a penny out of his whiskers and freezes as it rolls away.",
+      "check": "His belly lands a beat before his whiskers settle.",
+      "id": "03"
+    },
+    {
+      "decade": "1930s",
+      "title": "The last fare",
+      "direction": "Rubber hose. Use round masses, pie-cut pupils, even black lines and a bouncing rhythm in greyscale.",
+      "pen_recipe": "hose",
+      "cast": {
+        "animal": "a tap-dancing walrus",
+        "human": "a streetcar conductor",
+        "object": "a mechanical fare box"
+      },
+      "background": "Three grey window shapes slide behind the riders.",
+      "foreground": "Put the entry rail on the far left.",
+      "kind": "object",
+      "name": "Miss Clink",
+      "role": "a mechanical fare box",
+      "motivation": "She secretly loves a good dancer.",
+      "design": "An oval fare box with a coin slot above pie-cut eyes and long, looping gloved arms.",
+      "action": "Catches the penny, bounces to the rhythm and drops it back into the walrus’s shoe.",
+      "check": "The coin disappears into the slot only once and comes out of the change chute.",
+      "id": "04"
+    },
+    {
+      "decade": "1940s",
+      "title": "Cloud mail",
+      "direction": "Build volume with overlapping ovals. Plant the feet before a heavy lift and let loose cloth catch up.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a pelican",
+        "human": "an airmail pilot",
+        "object": "a canvas mail sack"
+      },
+      "background": "A painted runway fades into pale morning clouds.",
+      "foreground": "Keep the windsock pole clear of the sack.",
+      "kind": "animal",
+      "name": "Parcel Bea",
+      "role": "a pelican",
+      "motivation": "She wants to carry every letter in one trip.",
+      "design": "A low pear-shaped pouch and one upturned crown feather.",
+      "action": "Heaves the sack into her bill, tips forward, then braces on the tip of her beak.",
+      "check": "The pouch grows as the sack enters. Her feet stay planted until the tip.",
+      "id": "05"
+    },
+    {
+      "decade": "1940s",
+      "title": "Cloud mail",
+      "direction": "Build volume with overlapping ovals. Plant the feet before a heavy lift and let loose cloth catch up.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a pelican",
+        "human": "an airmail pilot",
+        "object": "a canvas mail sack"
+      },
+      "background": "A painted runway fades into pale morning clouds.",
+      "foreground": "Keep the windsock pole clear of the sack.",
+      "kind": "human",
+      "name": "Nell Crosswind",
+      "role": "an airmail pilot",
+      "motivation": "She promised to deliver one last postcard.",
+      "design": "A square flight jacket, high goggles and a long striped scarf.",
+      "action": "Leans into a gust, catches the card against her goggles and peeks beneath it.",
+      "check": "The scarf changes direction after the body stops.",
+      "id": "06"
+    },
+    {
+      "decade": "1950s",
+      "title": "Table for two",
+      "direction": "Use offset colour, thin ink, angular silhouettes and long holds. Pick mustard, teal and cream.",
+      "pen_recipe": "midcentury",
+      "cast": {
+        "animal": "a heron",
+        "human": "a diner cook",
+        "object": "a chrome pop-up toaster"
+      },
+      "background": "A tilted window and sun disc suggest a roadside diner.",
+      "foreground": "Run a thin counter edge just under the action.",
+      "kind": "animal",
+      "name": "Dot Skillet",
+      "role": "a heron",
+      "motivation": "She insists on catching breakfast without moving her feet.",
+      "design": "A triangle beak, two pin legs and a neck folded like a carpenter’s rule.",
+      "action": "Waits perfectly still, snaps her neck out to catch toast and returns with a crust moustache.",
+      "check": "The beak and toast meet in open space.",
+      "id": "07"
+    },
+    {
+      "decade": "1950s",
+      "title": "Table for two",
+      "direction": "Use offset colour, thin ink, angular silhouettes and long holds. Pick mustard, teal and cream.",
+      "pen_recipe": "midcentury",
+      "cast": {
+        "animal": "a heron",
+        "human": "a diner cook",
+        "object": "a chrome pop-up toaster"
+      },
+      "background": "A tilted window and sun disc suggest a roadside diner.",
+      "foreground": "Run a thin counter edge just under the action.",
+      "kind": "object",
+      "name": "Kit Crumb",
+      "role": "a chrome pop-up toaster",
+      "motivation": "He is trying to serve two plates at exactly the same time.",
+      "design": "A trapezoid shell with dot eyes, two off-centre slots and one tiny lever hand.",
+      "action": "Dips the lever, launches two slices in opposite directions and tilts to inspect the landing.",
+      "check": "Both slices leave from their own slots. Keep the casing rigid.",
+      "id": "08"
+    },
+    {
+      "decade": "1960s",
+      "title": "Stand by for weather",
+      "direction": "Hold the body in a graphic pose. Use a few replaceable brows, mouths and hands for the joke.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a chameleon",
+        "human": "a television weather presenter",
+        "object": "a magnetic weather map"
+      },
+      "background": "A flat coastline sits on a blue studio wall.",
+      "foreground": "Frame one edge with a dark camera hood.",
+      "kind": "animal",
+      "name": "Dew",
+      "role": "a chameleon",
+      "motivation": "He wants to blend in before the broadcast begins.",
+      "design": "A tight spiral tail and two independently aimed eyes over a flat green wedge.",
+      "action": "Matches the map blue, watches a cloud slide over him and sneezes back to green.",
+      "check": "Hold the outline fixed through the colour change. Let the eyes lead the sneeze.",
+      "id": "09"
+    },
+    {
+      "decade": "1960s",
+      "title": "Stand by for weather",
+      "direction": "Hold the body in a graphic pose. Use a few replaceable brows, mouths and hands for the joke.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a chameleon",
+        "human": "a television weather presenter",
+        "object": "a magnetic weather map"
+      },
+      "background": "A flat coastline sits on a blue studio wall.",
+      "foreground": "Frame one edge with a dark camera hood.",
+      "kind": "human",
+      "name": "Iris Gale",
+      "role": "a television weather presenter",
+      "motivation": "She needs to hide the fact that her forecast has escaped.",
+      "design": "A bell-shaped jacket, a tall rolled fringe and one arrow-straight pointer.",
+      "action": "Smiles at the camera, tracks a crawling cloud with her pupils and pins it with the pointer.",
+      "check": "Keep her smile unchanged until the pointer lands.",
+      "id": "10"
+    },
+    {
+      "decade": "1970s",
+      "title": "Last song at the rink",
+      "direction": "Paint soft pools of ochre light over plum shadows. Let a slow glide carry most of the shot.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a tortoise on quad skates",
+        "human": "a roller rink DJ",
+        "object": "a mirror ball"
+      },
+      "background": "Soft bands of reflected light curve around an empty rink.",
+      "foreground": "Use one blurred bench edge below the wheels.",
+      "kind": "animal",
+      "name": "Velvet Wheels",
+      "role": "a tortoise on quad skates",
+      "motivation": "She wants the final lap to last forever.",
+      "design": "A low domed shell, a cream headband and eight tiny amber wheels.",
+      "action": "Coasts through the last pool of light, tucks her head in and lets one foot keep dancing.",
+      "check": "The rolling shell keeps its speed while the foot marks time.",
+      "id": "11"
+    },
+    {
+      "decade": "1980s",
+      "title": "The high score rescue",
+      "direction": "Use bevels, a single hard shadow and strong diagonals. Wind up small and hold the most extreme pose.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a sugar glider",
+        "human": "an arcade technician",
+        "object": "a tabletop arcade joystick"
+      },
+      "background": "A row of dark arcade cabinets recedes toward a single bright screen.",
+      "foreground": "Leave the top of the control panel visible.",
+      "kind": "animal",
+      "name": "Zip Voltage",
+      "role": "a sugar glider",
+      "motivation": "He wants to reach the controls before the countdown ends.",
+      "design": "A kite-shaped gliding membrane and a lightning stripe on a long tail.",
+      "action": "Crouches, opens into a diamond and lands with both paws on the button.",
+      "check": "The membrane folds away on landing. Keep the button visible until contact.",
+      "id": "12"
+    },
+    {
+      "decade": "1980s",
+      "title": "The high score rescue",
+      "direction": "Use bevels, a single hard shadow and strong diagonals. Wind up small and hold the most extreme pose.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a sugar glider",
+        "human": "an arcade technician",
+        "object": "a tabletop arcade joystick"
+      },
+      "background": "A row of dark arcade cabinets recedes toward a single bright screen.",
+      "foreground": "Leave the top of the control panel visible.",
+      "kind": "object",
+      "name": "Captain Pivot",
+      "role": "a tabletop arcade joystick",
+      "motivation": "He wants to win without a player.",
+      "design": "A red ball grip, a short steel shaft and an accordion boot shaped like a jaw.",
+      "action": "Pulls back, slams diagonally into the corner and snaps upright with a proud shiver.",
+      "check": "The shaft always rotates around the same socket.",
+      "id": "13"
+    },
+    {
+      "decade": "1990s",
+      "title": "Rewind fine",
+      "direction": "Push the outlines, eyes and proportions. Hit two extreme poses with a single hard shadow.",
+      "pen_recipe": "saturday",
+      "cast": {
+        "animal": "a raccoon",
+        "human": "a video store clerk",
+        "object": "a VHS cassette"
+      },
+      "background": "Use a loud purple wall with two rows of blank tape cases.",
+      "foreground": "Keep the return slot low enough to see both hands.",
+      "kind": "animal",
+      "name": "Riff Replay",
+      "role": "a raccoon",
+      "motivation": "He swears the tape was already tangled.",
+      "design": "A giant wedge head, tiny sneakers and a striped tail wider than his waist.",
+      "action": "Tugs the ribbon, spins into a tape cocoon and flashes an enormous innocent grin.",
+      "check": "Leave the eyes and grin clear when the tape wraps.",
+      "id": "14"
+    },
+    {
+      "decade": "1990s",
+      "title": "Rewind fine",
+      "direction": "Push the outlines, eyes and proportions. Hit two extreme poses with a single hard shadow.",
+      "pen_recipe": "saturday",
+      "cast": {
+        "animal": "a raccoon",
+        "human": "a video store clerk",
+        "object": "a VHS cassette"
+      },
+      "background": "Use a loud purple wall with two rows of blank tape cases.",
+      "foreground": "Keep the return slot low enough to see both hands.",
+      "kind": "human",
+      "name": "June Freeze",
+      "role": "a video store clerk",
+      "motivation": "She has seen this excuse one hundred times.",
+      "design": "Huge square glasses, a triangle torso and two blocky lime shoes.",
+      "action": "Holds out a palm, sees the tangle and drops her jaw all the way to the counter.",
+      "check": "Her glasses stay level through the jaw drop.",
+      "id": "15"
+    },
+    {
+      "decade": "2000s",
+      "title": "One bar left",
+      "direction": "Use flat vector cutouts with hidden joint seams. Let a fixed hinge and a quick face swap carry the gag.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a hermit crab",
+        "human": "a boardwalk repair vendor",
+        "object": "a clamshell mobile phone"
+      },
+      "background": "Repeat three beach kiosks against a clean cyan sky.",
+      "foreground": "Place a towel along the bottom edge.",
+      "kind": "animal",
+      "name": "Scoot",
+      "role": "a hermit crab",
+      "motivation": "He is apartment hunting on the beach.",
+      "design": "Two mismatched claws and a tiny triangle pennant on a spiral shell.",
+      "action": "Backs toward an open phone, tests the keypad with one leg and retreats when it vibrates.",
+      "check": "The planted claws stay still as the shell rocks.",
+      "id": "16"
+    },
+    {
+      "decade": "2000s",
+      "title": "One bar left",
+      "direction": "Use flat vector cutouts with hidden joint seams. Let a fixed hinge and a quick face swap carry the gag.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a hermit crab",
+        "human": "a boardwalk repair vendor",
+        "object": "a clamshell mobile phone"
+      },
+      "background": "Repeat three beach kiosks against a clean cyan sky.",
+      "foreground": "Place a towel along the bottom edge.",
+      "kind": "object",
+      "name": "Flick",
+      "role": "a clamshell mobile phone",
+      "motivation": "She desperately wants the crab to answer her call.",
+      "design": "A lilac hinged case, a stub antenna and two pixel eyes on the inner screen.",
+      "action": "Vibrates across the towel, flips open and changes her eyes into pleading crescents.",
+      "check": "The screen stays attached at the hinge and the eyes appear only after opening.",
+      "id": "17"
+    },
+    {
+      "decade": "2010s",
+      "title": "A table by the window",
+      "direction": "Use one soft shape, tiny wide-set eyes, pastel fills and a gentle settling motion.",
+      "pen_recipe": "modern",
+      "cast": {
+        "animal": "an otter",
+        "human": "a café barista",
+        "object": "a tablet on a swivel stand"
+      },
+      "background": "Use a peach window shape and a pale mint wall.",
+      "foreground": "Leave a clean patch of counter beneath the paws.",
+      "kind": "animal",
+      "name": "Miso",
+      "role": "an otter",
+      "motivation": "He wants to leave a tip but cannot bear to part with his favourite pebble.",
+      "design": "A soft bean silhouette, small round paws and one coral cheek patch.",
+      "action": "Offers the pebble to the screen, pauses and hugs it back with a slow blink.",
+      "check": "Hold the stone between the paws so the change of heart reads at thumbnail size.",
+      "id": "18"
+    },
+    {
+      "decade": "2020s",
+      "title": "Proof of delivery",
+      "direction": "Mix torn-paper backgrounds with clean shapes. Shift the paper shadow only when the body lifts.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a pigeon",
+        "human": "a bicycle courier",
+        "object": "a pavement delivery robot"
+      },
+      "background": "Cut apartment steps from textured blue paper.",
+      "foreground": "Frame the doorstep with a torn strip of grass.",
+      "kind": "animal",
+      "name": "Purl",
+      "role": "a pigeon",
+      "motivation": "She thinks the delivery robot is a very large egg.",
+      "design": "A folded teardrop wing, a torn paper crest and a violet neck patch.",
+      "action": "Circles the robot, settles over its lid and lifts one puzzled foot when it moves.",
+      "check": "The moving lid must support the foot until it lifts.",
+      "id": "19"
+    },
+    {
+      "decade": "2020s",
+      "title": "Proof of delivery",
+      "direction": "Mix torn-paper backgrounds with clean shapes. Shift the paper shadow only when the body lifts.",
+      "pen_recipe": null,
+      "cast": {
+        "animal": "a pigeon",
+        "human": "a bicycle courier",
+        "object": "a pavement delivery robot"
+      },
+      "background": "Cut apartment steps from textured blue paper.",
+      "foreground": "Frame the doorstep with a torn strip of grass.",
+      "kind": "human",
+      "name": "Sol Bell",
+      "role": "a bicycle courier",
+      "motivation": "They need a delivery photo without the pigeon in it.",
+      "design": "A cropped rain cape, a tall rectangular pack and a bright crescent helmet.",
+      "action": "Frames the parcel with a phone, sidesteps the bird and discovers it posing in the new frame.",
+      "check": "Keep the phone steady relative to the hands. Let the pigeon move last.",
+      "id": "20"
+    }
+  ]
+}

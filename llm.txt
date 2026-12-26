@@ -4,6 +4,10 @@
 
 Start with a gesture. Describe what happened, which part leads and what stays still. Choose a silhouette, rhythm and joint layout that suit the idea. A human figure, seven bones and a four-second loop are all optional.
 
+## Casting Call
+
+[Draw a brief](https://animspec.github.io/character-guide/casting-call/) or [read the 20 concepts](https://animspec.github.io/character-guide/casting-call/briefs.json). Use one example at a time. For a blind comparison, provide only the decade, direction, recipe, setting, cast and chosen lead type. Ask for a new silhouette, motive, three poses, a silent ending and a movement check. Keep the example answer out of the prompt. A null pen_recipe means custom art direction. These briefs contain no artwork or rigs.
+
 ## Style and staging
 
 - [Cartoon eras](https://animspec.github.io/character-guide/staging/): Ask which shapes, timing and set the artist wants. The Pen pack accepts hose, midcentury, saturday and modern. The 1920s, 1940s, 1960s, 1970s, 1980s, 2000s and 2020s studies are custom drawing directions. Identify any approximation. Never invent an era key.
