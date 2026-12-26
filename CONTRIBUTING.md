@@ -23,6 +23,8 @@ Keep private information out of the draft. Do not publish anything.
 
 ## Sharing work safely
 
+Review the [guide’s licensing terms](https://animspec.github.io/character-guide/licensing.html). State whether your code can be distributed under Apache 2.0 and which examples you offer under CC BY 4.0. Identify exceptions explicitly. An idea submitted for discussion does not by itself grant permission to reuse an illustration.
+
 GitHub issues and pull requests are public. Share only material you can post. Name the creator, collaborators, tools and sources, and state the permissions or license for each asset and any separate code. Say whether others can display, modify or redistribute it. If you can only share a rendered preview, mark it **preview only** and leave out the source files. Juno is an example of this distinction. A submission does not guarantee inclusion.
 
 ## Turning an idea into a working study

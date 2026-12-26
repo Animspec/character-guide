@@ -32,3 +32,7 @@ ffmpeg -framerate 30 -i frames/ember/%03d.png -c:v libx264 -pix_fmt yuv420p -crf
 ```
 
 [Watch all five examples](https://animspec.github.io/character-guide/#gallery) · [Contribute your own character](https://github.com/Animspec/character-guide/blob/main/CONTRIBUTING.md)
+
+## Licensing and reuse
+
+The drawings, example JSON and instructions are by AnimSpec under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). For adaptations, credit “[Ember, Clover and Lumi by AnimSpec](https://github.com/Animspec/character-guide/tree/main/studies)”, link the license, retain any notices and say what changed. The renderer uses [Apache 2.0](../LICENSE). Both [content terms](../CC-BY-4.0.txt) and the software license are included at the archive root. Dependencies keep their own licenses. Juno is preview only and is excluded from this download.
