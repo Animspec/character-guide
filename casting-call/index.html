@@ -16,9 +16,9 @@
       </header>
       <h1>Casting <em>Call</em></h1>
       <p>
-        Eleven decades. Twenty leads. Pick a character, study the gag and copy a
-        prompt to invent a new lead. Every scene has an animal, a person and a
-        period object. Any one can take the lead.
+        Eleven decades. Twenty leads. Select an illustration to enlarge it,
+        study the gag and copy a prompt to invent a new lead. Every scene has an
+        animal, a person and a period object. Any one can take the lead.
       </p>
       <a href="briefs.json" download="AnimSpec-Casting-Call.json"
         >Download all 20 briefs (JSON)</a
@@ -54,16 +54,32 @@
           their choices with the original card.
         </p>
         <p>
-          Four decades have matching Pen recipes. The others suggest custom
-          drawing exercises. These are writing prompts for character design. You
-          can take a design to the <a href="../#rig">bone sketchbook</a> once
-          you have drawn it.
+          These AI-generated concept illustrations show one possible design for
+          each lead. The four-second actions are writing prompts. Four decades
+          have matching Pen recipes. The others suggest custom drawing
+          exercises. You can take a design to the
+          <a href="../#rig">bone sketchbook</a> once you have drawn it.
         </p>
       </section>
     </main>
+    <dialog id="viewer" aria-labelledby="art-name">
+      <div class="line">
+        <b id="art-name" aria-live="polite"></b>
+        <button id="art-close">Close</button>
+      </div>
+      <div id="art-stage"></div>
+      <div class="line">
+        <button id="art-prev">← Previous</button>
+        <b id="art-count"></b>
+        <button id="art-next">Next →</button>
+      </div>
+    </dialog>
     <dialog id="box" aria-labelledby="name">
       <div class="line"><b>LLM prompt</b><button id="close">Close</button></div>
-      <h3 id="name"></h3>
+      <div class="identity">
+        <div id="sample"></div>
+        <h3 id="name"></h3>
+      </div>
       <select id="mode" aria-label="Prompt type">
         <option value="new">Invent a new lead</option>
         <option value="blind">Blind test</option>

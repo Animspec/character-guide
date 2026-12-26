@@ -22,6 +22,10 @@ In the starter kit, run `npm start -- hello --station` to render Pip between the
 [Draw a character brief](https://animspec.github.io/character-guide/casting-call/) or [read the JSON](casting-call/briefs.json).
 The 20 writing prompts cover 11 decades with an animal, human and object in each setting. Use Blind draw to compare two models with the same prompt, or recast a scene to change who drives the action. The page builds prompts locally. You decide where to paste them.
 
+Each card has an AI-generated concept illustration made with OpenAI image generation for this guide. These stills illustrate the brief independently of the Pen renderer. Select a card image to open the gallery and use the arrow keys to browse the filtered results. Blind prompts omit the example image and text.
+
+The WebP files in `casting-call/art/` each contain four panels. Match the stable ID in `deck.js` to its sheet number, corner (nw, ne, sw, se) and image description. Keep image data out of the JSON prompts.
+
 Serve the guide over HTTP as described above. The deck reads `casting-call/briefs.json` directly. Keep a stable ID per example, match the role to the chosen cast member and use `null` for custom studies. To check an edit, try a random draw, a blind draw and all three recasts, then compare the downloaded JSON with the source.
 
 ## Explore the cast
