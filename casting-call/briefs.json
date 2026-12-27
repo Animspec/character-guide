@@ -1,5 +1,11 @@
 {
   "instruction": "Create one original cartoon lead. Use the example to understand the era and the acting problem. Change the name, silhouette, motive and ending. Keep the lead type, decade and location. Give the new lead one feature that must stay consistent. Describe a four-second silent shot in three poses, the background and foreground, and a specific way to check the movement. State which parts move separately and whether another drawing is needed. Use a valid Pen recipe only when supplied. A null recipe means custom art direction. Return a short concept for review.",
+  "attribution": {
+    "credit": "Casting Call by AnimSpec",
+    "source": "https://animspec.github.io/character-guide/casting-call/",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
   "examples": [
     {
       "decade": "1920s",

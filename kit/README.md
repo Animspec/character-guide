@@ -39,3 +39,7 @@ The two scenery layers use `type: "image"`, `colour: "asset"` and `drive: "none"
 For your own character make a fresh copy. Use the [bone sketchbook](https://animspec.github.io/character-guide/#rig) to generate hello.json and place your PNG beside it as pip.png. Only hello.json will match the new artwork. Rebuild the other two specs if you want more moods. After intentionally editing pip.png, update the digest with npm start -- hello --update-art. Check joint placement whenever the crop changes.
 
 The host uses AnimSpec 1.1.1, @animspec/puppet 0.1.0, @napi-rs/canvas 1.0.11, creative mode, a neutral signal and seed 27. It sizes the canvas to the image aspect ratio at 700 px high. Keep the glove away from the headset and the base still. One image cannot reveal hidden parts. See CHARACTER.md for a suggested handoff.
+
+## Licensing and reuse
+
+The Pip artwork, station scenery, example JSON and instructions are by AnimSpec under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). For adaptations, credit “[Pip by AnimSpec](https://github.com/Animspec/character-guide/tree/main/kit)”, link the license, retain any notices and say what changed. The renderer uses [Apache 2.0](../LICENSE). Both [content terms](../CC-BY-4.0.txt) and the software license are included at the archive root. Dependencies keep their own licenses. Juno is preview only and is excluded from this download.
